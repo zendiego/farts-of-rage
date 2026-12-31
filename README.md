@@ -10,4 +10,4 @@ A beat-'em-up on the Promenade des Anglais in Nice. The gas is a weapon.
 
 This repository holds only the finished game, made from its source by a program. Changes made here are overwritten.
 
-Font: Press Start 2P, SIL Open Font License.
+Map data (c) [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL, by way of Overture Maps. Heights: SRTM, EU-DEM (Copernicus). Font: Fredoka, SIL Open Font License.
